@@ -1,0 +1,9 @@
+/Data/
+/artifacts/
+/Blackout*.exe
+*.log
+*.pdb
+*.user
+.vs/
+[Bb]in/
+[Oo]bj/
